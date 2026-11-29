@@ -1,13 +1,13 @@
 ---
 name: pipe-live
-description: Pipeline completo — recebe link do YouTube e roda em sequência youtube-to-md, outline, marca-texto, mind-map, jornada-multiplicacao, atualização do index.html, mensagem-whatsapp e commit+push pra main (dispara publicação automática do site estático). Use quando usuário pedir /pipe-live <URL> ou "processa essa live completa".
+description: Pipeline completo — recebe link do YouTube e roda em sequência video-notes, outline, marca-texto, mind-map, jornada-multiplicacao, atualização do index.html, mensagem-whatsapp e commit+push pra main (dispara publicação automática do site estático). Use quando usuário pedir /pipe-live <URL> ou "processa essa live completa".
 ---
 
 # pipe-live
 
 Roda o fluxo completo a partir de um link do YouTube, em ordem:
 
-1. `youtube-to-md` — gera `content/youtube/<titulo>.md`
+1. `video-notes` (plugin lukeware-hub/video-notes) — gera `content/youtube/<titulo>.md`
 2. `outline` — gera `content/outline/<mesmo-nome>.md`
 3. `marca-texto` — destaca trechos-chave nesse mesmo outline (já roda embutido dentro da skill `outline`, mas confira aqui se rodou)
 4. `mind-map` — gera e publica `content/mind-map/html/<mesmo-nome>.html` e `content/mind-map/png/<mesmo-nome>.png`
@@ -24,7 +24,7 @@ Roda o fluxo completo a partir de um link do YouTube, em ordem:
 
 ## Passos
 
-1. Rodar a skill `youtube-to-md` com a URL informada.
+1. Rodar a skill `video-notes` com a URL informada, salvando em `content/youtube` (`--out-dir content/youtube`, títulos em pt).
    - Aguardar terminar (script + Resumo/Conclusão preenchidos).
    - Guardar o caminho do arquivo gerado: `content/youtube/<titulo-slug>.md`.
 2. Rodar a skill `outline` passando esse mesmo arquivo como argumento.

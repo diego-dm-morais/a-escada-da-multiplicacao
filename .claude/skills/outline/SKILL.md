@@ -1,6 +1,6 @@
 ---
 name: outline
-description: Gera esboço de pregação de 10 minutos, dividido em 3 partes, com referências bíblicas, a partir de um arquivo markdown de transcrição (gerado pela skill youtube-to-md). Use quando usuário pedir /outline <arquivo.md> ou "esboço de pregação".
+description: Gera esboço de pregação de 10 minutos, dividido em 3 partes, com referências bíblicas, a partir de um arquivo markdown de transcrição (gerado pela skill video-notes). Use quando usuário pedir /outline <arquivo.md> ou "esboço de pregação".
 ---
 
 # outline

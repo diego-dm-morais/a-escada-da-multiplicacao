@@ -5,7 +5,7 @@ description: Gera um mapa mental visual (imagem, estilo aquarela/hand-drawn eleg
 
 # mind-map
 
-Gera mapa mental visual e elegante (estilo aquarela, hand-drawn, referência: cards com bordas arredondadas coloridas ao redor de um título central com ilustração) resumindo o conteúdo de um `.md` (transcrição gerada por `/youtube-to-md` ou esboço de `/outline`).
+Gera mapa mental visual e elegante (estilo aquarela, hand-drawn, referência: cards com bordas arredondadas coloridas ao redor de um título central com ilustração) resumindo o conteúdo de um `.md` (transcrição gerada pela skill `video-notes` ou esboço de `/outline`).
 
 ## Uso
 
