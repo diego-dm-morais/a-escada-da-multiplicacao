@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "video-notes": {
+      "source": { "source": "github", "repo": "lukeware-hub/video-notes" }
+    }
+  },
+  "enabledPlugins": {
+    "video-notes@video-notes": true
+  }
+}
